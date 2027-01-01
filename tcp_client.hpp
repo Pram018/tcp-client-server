@@ -14,7 +14,7 @@ public:
     TcpClient();
     ~TcpClient();
 
-    void connect(std::string& host, int port);
+    bool connect(std::string& host, int port);
     void send(std::string& msg);
     std::string recieve();
     void disconnect();
